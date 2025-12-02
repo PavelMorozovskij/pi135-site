@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: ghostwhite;
+}
+
+
+header {
+    background-color: rgb(238, 155, 1);
+    text-align: center;
+}
+
+footer {
+    background-color: rgb(219, 143, 1);
+    color: ghostwhite;
+    padding: 20px 40px;
+}
+
+#introduction {
+    background-color: rgb(255, 255, 255);
+    padding: 20px 40px;
+    text-align: center;
+}
+
+#introduction p {
+    background-color: rgb(236, 210, 155);
+}
+
+#information {
+    background-color: rgb(245, 219, 180);
+    padding: 20px 40px;
+}
+
+h2 {
+    text-align: center;
+    font-family: "Arvo", serif;
+    font-weight: bold;
+}
+
+p {
+    font-family: "PT Serif", serif;
+    text-align: left;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+h3:first-line {
+    font-family: "Arvo", serif;
+    font-weight: bold;
+}
+
+h3 {
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px;
+    font-family: "Arvo", serif;
+    font-weight: bold;
+}
+
+#mailicon{
+    display: block;
+    margin-right: auto;
+}
+#shannonImage {
+    display: block;
+    margin: 0 auto;
+}
+#shannonImage2 {
+    display: block;
+    margin: 0 auto;
+}
+#shannonTheory {
+    display: block;
+    margin: 0 auto;
+}
+.ShannonInfoImg {
+    display: block;
+    margin: 0 auto;
+}
+
+a:link{
+    color: rgb(255, 68, 0);
+}
+a:focus{
+    color: blue;
+}
+a:hover{
+    color: blueviolet;
+}
+a:visited{
+    color: rgb(255, 68, 0);
+}
+
+.info li:nth-child(even) a {
+    color: rgb(255, 0, 0);
+}
+
+#terms-list::after{
+    content: "Важно!";
+    color: black;
+    font-size: 80%;
+    padding: 2px;
+}
+
+.my-table{
+    border: solid 5px red;
+    border-collapse: collapse;
+    background-color: blanchedalmond; 
+}
+.my-table td, .my-table th{
+    border-bottom: solid 1px black;
+    padding: 10px 15px;
+}
+
+.my-table tr:nth-child(odd) {
+    color: blue;
+}
+
+.my-table td:nth-child(even), .my-table th:nth-child(even) {
+    background-color: cadetblue;
+}
+
+.my-table tr:last-child td:nth-child(2) {
+    text-align: center;
+}
+
+#register{
+    width: 320px;
+    margin: 10px auto;
+    border-radius: 30px;
+    padding: 40px;
+    background-color: rgb(122, 237, 255);
+}
+
+#register input[type=text], 
+#register input[type=password], 
+#register textarea, 
+#register select{
+    background-color: snow;
+    padding: 5px;
+    border-radius: 5px;
+    color: black;
+    margin-bottom: 10px;
+    border: 1px solid black;
+}
+
+#register input[type=submit]{
+    background-color: darkslateblue;
+    border-radius: 15px;
+    padding: 10px;
+    color: snow;
+    border:none
+}
+
+#register input[type=submit]:hover{
+    background: purple;
+}
+#register input[type=radio]{
+    accent-color: green;
+}
